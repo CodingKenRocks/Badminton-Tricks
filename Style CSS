@@ -2,12 +2,10 @@ ul {
   list-style-type: none;
   margin: 0
   padding: 1.25rem;
-  border: solid;
   background-color: lightgrey;
   width: 10rem;
-  font-size: 1.35rem;
-  font-family: Times New Roman;
-  color: black;
+  height: 100%
+  position: fixed;
 }
 .title {
   font-weight: bold;
@@ -20,4 +18,17 @@ ul {
   font-family: comfortaa;
   text-align: right;
   color: black;
+}
+li a {
+  display: flex;
+  color: black;
+  padding: 1rem;
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-family: Times New Roman;
+  color: black;
+}
+li a:hover {
+  background-color: #4A4A4A
+  color: white;
 }
