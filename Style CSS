@@ -1,4 +1,8 @@
 ul {
   list-style-type: none;
   margin: 0
-  padding: 
+  padding: 1.25rem;
+  border: solid;
+  background-color: lightgrey;
+  width: 10rem;
+}
