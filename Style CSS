@@ -5,6 +5,19 @@ ul {
   border: solid;
   background-color: lightgrey;
   width: 10rem;
-  font-size: 1.25rem;
+  font-size: 1.35rem;
   font-family: Times New Roman;
+  color: black;
+}
+.title {
+  font-weight: bold;
+  font-size: 1.5rem;
+  font-family: Times New Roman;
+  color: black;
+}
+.description {
+  font-size: 1.25rem;
+  font-family: comfortaa;
+  text-align: right;
+  color: black;
 }
