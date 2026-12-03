@@ -14,12 +14,14 @@ ul {
   text-alighn: center;
   color: black;
 }
+
 .description {
   font-size: 1.25rem;
   font-family: comfortaa;
   text-align: right;
   color: black;
 }
+
 .navbar a {
   display: flex;
   color: black;
@@ -29,7 +31,19 @@ ul {
   font-family: Times New Roman;
   color: black;
 }
+
 .navbar a:hover {
   background-color: #4A4A4A;
   color: white;
+}
+
+.text-with-image1 {
+  display: flex;
+  align-items: center;
+  gap: 5rem;
+}
+
+.text-with-image1 {
+  width: 50rem;
+  height: 50rem;
 }
