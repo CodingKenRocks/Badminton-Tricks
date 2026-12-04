@@ -39,7 +39,7 @@ ul {
 
 .text-with-image1 {
   display: flex;
-  align-items: center;
+  align-items: right;
   gap: 5rem;
 }
 
