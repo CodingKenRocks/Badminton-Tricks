@@ -1,19 +1,19 @@
-ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 1.25rem;
-  width: 10rem;
-  height: 100vh;
-  box-sizing: border-box;
+.navbar {
   position: fixed;
   top: 0;
+  bottom: 0;
   left: 0;
+  width: 10rem;
+  padding: 1.25rem;
+  box-sizing: border-box;
+  background-color: lightgrey;
 }
+
 .title {
   font-weight: bold;
   font-size: 1.5rem;
   font-family: Times New Roman;
-  text-alighn: center;
+  text-align: center;
   color: black;
 }
 
@@ -25,8 +25,7 @@ ul {
 }
 
 .navbar a {
-  background-color: lightgrey;
-  display: flex;
+  display: block;
   color: black;
   padding: 1rem;
   text-decoration: none;
@@ -45,10 +44,5 @@ ul {
   gap: 2rem;
   height: auto;
   width: 100%;
-}
-
-.text-with-image1 {
-  width: 100%;
-  height: auto;
   flex-shrink: 0;
 }
