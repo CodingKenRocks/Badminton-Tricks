@@ -40,10 +40,13 @@ ul {
 .text-with-image1 {
   display: flex;
   align-items: right;
-  gap: 5rem;
+  gap: 2rem;
+  height: auto;
+  width: 40rem;
 }
 
 .text-with-image1 {
-  width: auto;
+  width: 40rem;
   height: auto;
+  flex-shrink: 0;
 }
