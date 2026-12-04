@@ -46,3 +46,31 @@
   width: 100%;
   flex-shrink: 0;
 }
+
+.video-and-text {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  margin-left: 14rem;
+}
+
+.video-and-text video {
+  width: 50%;
+  height: auto;
+}
+
+.video-and-text .text {
+  width: 50%;
+}
+
+@media (max-width: 700px) {
+  .video-and-text {
+    display: block;
+    margin-left: 12rem;
+  }
+
+  .video-and-text video,
+  .video-and-text .text {
+    width: 100%;
+  }
+}
