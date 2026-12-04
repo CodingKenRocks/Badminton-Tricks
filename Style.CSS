@@ -55,7 +55,7 @@
 }
 
 .video-and-text video {
-  width: 50%;
+  width: auto;
   height: auto;
 }
 
