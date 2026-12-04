@@ -44,6 +44,6 @@ ul {
 }
 
 .text-with-image1 {
-  width: 50rem;
-  height: 50rem;
+  width: auto;
+  height: auto;
 }
