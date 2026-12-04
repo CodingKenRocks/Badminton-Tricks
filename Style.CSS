@@ -42,11 +42,11 @@ ul {
   align-items: right;
   gap: 2rem;
   height: auto;
-  width: 40rem;
+  width: 100%;
 }
 
 .text-with-image1 {
-  width: 40rem;
+  width: 100%;
   height: auto;
   flex-shrink: 0;
 }
